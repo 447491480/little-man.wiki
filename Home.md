@@ -7,7 +7,7 @@
 ### [1，基于express 二次封装的 mvc 框架](https://github.com/447491480/little-man/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
 ### [2，实现基于环境的配置文件读取（依赖 little-man-config 【是的，没错，这是作者自己的包】）](https://github.com/447491480/little-man/wiki/%E5%AE%9E%E7%8E%B0%E5%9F%BA%E4%BA%8E%E7%8E%AF%E5%A2%83%E7%9A%84%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96)
 ### 3，[支持多数据库同时配置，支持mysql,mariadb,sqlite,postgres,mssql(依赖 sequelize.js)](https://github.com/447491480/little-man/wiki/%E6%94%AF%E6%8C%81%E5%A4%9A%E6%95%B0%E6%8D%AE%E5%BA%93%E5%90%8C%E6%97%B6%E9%85%8D%E7%BD%AE)
-### 4，内置可配置的后台模板（基于layui 改造）
+### 4，[内置可配置的后台模板（基于layui 改造）](https://github.com/447491480/little-man/wiki/%E5%86%85%E7%BD%AE%E5%8F%AF%E9%85%8D%E7%BD%AE%E7%9A%84%E5%90%8E%E5%8F%B0%E6%A8%A1%E6%9D%BF)
 ### 5，内置数据库模型生成工具（依赖 sequelize-auto ）
 ### 6，定时任务集成（依赖 node-schedule)
 ### 7，日志功能集成（依赖 log4js)
