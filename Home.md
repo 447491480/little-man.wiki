@@ -4,7 +4,7 @@
 ### 女儿名字叫小满，她妈妈有一次很高兴的给女儿起了一个英文名。所以这个框架就用了这个名字。
 
 ### [开始使用](https://github.com/447491480/little-man/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
-### 1，基于express 二次封装的 mvc 框架
+### [1，基于express 二次封装的 mvc 框架](https://github.com/447491480/little-man/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
 ### 2，实现基于环境的配置文件读取（依赖 little-man-config 【是的，没错，这是作者自己的包】）
 ### 3，支持多数据库同时配置，支持mysql,mariadb,sqlite,postgres,mssql(依赖 sequelize.js)
 ### 4，内置可配置的后台模板（基于layui 改造）
